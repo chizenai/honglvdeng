@@ -1,0 +1,19 @@
+# Traffic Light Detection Configuration for YOLOv5
+
+# Paths
+path: D:/xm/新建文件夹/honglvdeng/data/generated  # dataset root dir
+train: images/train  # train images (relative to 'path')
+val: images/val  # val images (relative to 'path')
+test:  # test images (optional)
+
+# Classes
+names:
+  0: red_light
+  1: green_light
+  2: yellow_light
+  3: red_arrow
+  4: green_arrow
+  5: yellow_arrow
+
+# Number of classes
+nc: 6
